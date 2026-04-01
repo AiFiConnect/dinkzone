@@ -1,0 +1,20 @@
+{
+  "name": "dinkzone",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "format": "turbo run format",
+    "web:dev": "pnpm --filter web dev",
+    "web:build": "pnpm --filter web build",
+    "web:start": "pnpm --filter web start",
+    "api:dev": "pnpm --dir apps/api run dev",
+    "api:start": "pnpm --dir apps/api run start"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.14"
+  }
+}

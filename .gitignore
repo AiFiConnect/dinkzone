@@ -1,0 +1,14 @@
+node_modules
+.next
+dist
+.env
+.env.*
+!.env.example
+.venv
+__pycache__
+*.pyc
+.DS_Store
+coverage
+npm-debug.log*
+pnpm-lock.yaml
+
